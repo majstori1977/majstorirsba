@@ -1,0 +1,1 @@
+ALTER TABLE public.providers ADD COLUMN provider_type TEXT NOT NULL DEFAULT 'majstor' CHECK (provider_type IN ('majstor','izvodjac','firma'));

@@ -1,0 +1,1 @@
+ALTER TABLE public.provider_services ADD COLUMN IF NOT EXISTS emergency_24_7 boolean NOT NULL DEFAULT false;

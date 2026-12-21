@@ -1,0 +1,12 @@
+- [x] Add optional featured positions 1–10 per provider-service without changing existing assignments.
+- [x] Add admin featured-provider management with service/type/position filters and safe occupied-slot handling.
+- [x] Show featured providers first on each service page, ordered by position.
+- [x] Add rule tests and verify the admin and public flows; remove all test positions afterwards.
+- [ ] Waiting: provider/user data export from Manus and provider photos.
+- [x] Apply approved homepage text and centered counters from the document.
+- [x] Search providers by name, phone, area, description and assigned services after two characters; test and verify.
+- [x] Restrict role checks to the signed-in user's own role record.
+- [x] Replace browser-reported login outcomes with server-verified password attempts; scope lockouts to the request source.
+- [x] Require signed single-use provider tokens for anonymous visit and call events.
+- [x] Serve only photos referenced by active public provider profiles.
+- [ ] Waiting on owner: enable leaked-password protection in Supabase Auth settings.

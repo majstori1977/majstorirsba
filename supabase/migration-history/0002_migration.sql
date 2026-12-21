@@ -1,0 +1,1 @@
+ALTER TABLE public.providers ADD COLUMN gallery_urls TEXT[] NOT NULL DEFAULT '{}';
